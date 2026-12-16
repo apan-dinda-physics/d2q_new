@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D2Q: Driven Dissipative Quantum System group, IIT Hyderabad</title>
+<meta name="description" content="D2Q, the Driven Dissipative Quantum System group, Department of Physics, IIT Hyderabad.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/viz.js" defer></script>
+<script src="assets/js/home.js" defer></script>
+</head>
+<body>
+<div class="page">
+<header class="site-header">
+<a class="brand" href="index.html"><img src="assets/img/d2q-logo.svg" alt="D2Q, Driven Dissipative Quantum Systems" width="210" height="72"></a>
+<nav class="oq-nav" aria-label="Main"><a href="index.html" aria-current="page">About</a><a href="team.html">Team</a><a href="teaching.html">Teaching</a></nav>
+</header>
+<section class="oq-hero hero">
+<div class="oq-viz hero-viz"><div class="viz" data-kind="wigner" id="hero-viz" style="position:absolute;inset:0"></div></div>
+<div class="hero-copy-wrap">
+<div class="hero-copy-inner">
+<div style="max-width:560px;pointer-events:auto">
+<h1 class="oq-name" style="margin:0 0 20px;line-height:0"><img class="hero-mark" src="assets/img/d2q-mark.svg" alt="D2Q" width="233" height="170"></h1>
+<p style="margin:0 0 28px;font-family:'Hanken Grotesk',sans-serif;font-size:16px;color:#545C69">Driven Dissipative Quantum System group<br>Department of Physics, IIT Hyderabad</p>
+<p style="margin:0 0 32px;font-size:24px;line-height:1.4">No quantum system is ever truly alone. We study what happens when one meets its environment: how coherence is lost, and how it can be kept.</p>
+<p style="margin:0;font-size:20px;color:#2B3340"><i>ȧ</i>(<i>t</i>) = −<i>i</i>[<i>a</i>, <i>H</i>] − <span style="white-space:nowrap"><sup>γ</sup>⁄<sub>2</sub></span> <i>a</i>(<i>t</i>) − √<span style="text-decoration:overline"><i>γ</i></span> <i>a</i><sub>in</sub>(<i>t</i>)</p>
+<p style="margin:6px 0 0;font-family:'Hanken Grotesk',sans-serif;font-size:13px;color:#545C69">The quantum Langevin equation</p>
+</div>
+<div style="width:360px;max-width:100%;pointer-events:auto;font-family:'Hanken Grotesk',sans-serif;background:rgba(238,240,238,0.86);padding:20px 0 0;border-top:1px solid #18202E">
+<p style="margin:0 0 16px;font-size:14px;line-height:1.5;color:#2B3340">Live: the Wigner function of a Schrödinger-cat state. The amber troughs dip below zero, which no classical probability can do. Drag to turn it; raise the coupling and watch the environment flatten them.</p>
+<label for="oq-gamma" style="display:flex;justify-content:space-between;font-size:14px;font-weight:500;margin-bottom:4px"><span>Coupling to environment</span><span style="font-variant-numeric:tabular-nums">γ = <span id="gamma-label">0.040</span></span></label>
+<input id="oq-gamma" class="oq-range" type="range" min="0" max="0.25" step="0.005" value="0.04" style="width:100%">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:14px">
+<span style="color:#545C69">Coherence <span id="coh-label" style="color:#18202E;font-variant-numeric:tabular-nums;font-weight:500">1.00</span></span>
+<button type="button" id="prepare" style="font:inherit;font-weight:500;color:#18202E;background:transparent;border:1px solid #18202E;border-radius:22px;padding:10px 18px;min-height:44px;cursor:pointer">Prepare again</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="group-h" class="wrap split" style="padding-top:112px">
+<h2 id="group-h" class="side-h">About the group</h2>
+<div style="flex:1 1 480px;max-width:680px">
+<p style="margin:0 0 20px;font-size:21px;line-height:1.55">D2Q is a theoretical physics group in the Department of Physics at IIT Hyderabad, started in 2023 and led by Archak Purkayastha. We study quantum systems that are driven by external fields and lose energy and information to their surroundings at the same time.</p>
+<p style="margin:0 0 28px;font-size:19px;line-height:1.6">Such systems never reach ordinary thermal equilibrium. Our work runs from exact results and large-scale numerics to models of real devices, and spans many-body physics, statistical mechanics, transport and thermodynamics.</p>
+<p style="margin:0;font-family:'Hanken Grotesk',sans-serif;font-size:15px;font-weight:500;display:flex;flex-wrap:wrap;gap:12px 28px"><a href="team.html">Meet the team</a><a href="#join-h">Join the group</a></p>
+</div>
+</section>
+
+<figure class="wrap" style="margin:56px auto 0">
+<img src="assets/img/group.webp" alt="Members of the D2Q group seated together around a table" width="1448" height="846" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:2 / 1;object-fit:cover;object-position:50% 22%;border-radius:4px">
+<figcaption style="margin-top:12px;font-family:'Hanken Grotesk',sans-serif;font-size:14px;color:#545C69">The D2Q group.</figcaption>
+</figure>
+
+<section aria-labelledby="research-h" class="wrap" style="padding-top:112px">
+<div class="split" style="padding-bottom:8px;border-bottom:1px solid #CDD2CE">
+<h2 id="research-h" class="side-h">Research</h2>
+<p style="flex:1 1 480px;max-width:680px;margin:0 0 32px;font-size:19px;line-height:1.6">Five threads run through our work. Each figure below is a small live simulation: drag to turn it.</p>
+</div>
+<article style="display:flex;flex-wrap:wrap;gap:24px 64px;padding:40px 0;border-bottom:1px solid #CDD2CE">
+<div style="flex:1 1 520px;position:relative;height:440px;min-width:0"><div class="viz" data-kind="chain" style="position:absolute;inset:0"></div></div>
+<div style="flex:1 1 400px;max-width:560px;align-self:center">
+<h2 style="margin:0 0 12px;font-size:32px;font-weight:400;line-height:1.2">Driven dissipative quantum many-body systems</h2>
+<p style="margin:0;font-size:19px;line-height:1.6">Many interacting particles, pumped by a drive and leaking into their surroundings at the same time. Such systems never settle into thermal equilibrium; instead they reach steady states shaped by the balance between drive and loss. We study the phases, transitions and correlations that only exist in this open setting.</p>
+</div>
+</article>
+
+<article style="display:flex;flex-wrap:wrap;flex-direction:row-reverse;gap:24px 64px;padding:40px 0;border-bottom:1px solid #CDD2CE">
+<div style="flex:1 1 520px;position:relative;height:440px;min-width:0"><div class="viz" data-kind="bloch" style="position:absolute;inset:0"></div></div>
+<div style="flex:1 1 400px;max-width:560px;align-self:center">
+<h2 style="margin:0 0 12px;font-size:32px;font-weight:400;line-height:1.2">Far-from-equilibrium quantum statistical physics</h2>
+<p style="margin:0;font-size:19px;line-height:1.6">Statistical physics was built for systems in equilibrium. Pushed far from it, quantum systems relax to non-equilibrium steady states, spread anomalously or never relax at all. We develop the tools to describe them, from exact solutions to large-scale numerics.</p>
+<p style="margin:16px 0 0;font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#545C69">Related: <a href="#proj-h">disorder-free Sinai dynamics from Jaynes–Cummings ancillas</a></p>
+</div>
+</article>
+
+<article style="display:flex;flex-wrap:wrap;gap:24px 64px;padding:40px 0;border-bottom:1px solid #CDD2CE">
+<div style="flex:1 1 520px;position:relative;height:440px;min-width:0"><div class="viz" data-kind="engine" style="position:absolute;inset:0"></div></div>
+<div style="flex:1 1 400px;max-width:560px;align-self:center">
+<h2 style="margin:0 0 12px;font-size:32px;font-weight:400;line-height:1.2">Quantum transport and thermodynamics</h2>
+<p style="margin:0;font-size:19px;line-height:1.6">How heat, particles and spin flow through quantum matter placed between reservoirs at different temperatures or chemical potentials. We ask what limits quantum effects place on currents, efficiency and fluctuations, and how small quantum machines turn heat into work.</p>
+</div>
+</article>
+
+<article style="display:flex;flex-wrap:wrap;flex-direction:row-reverse;gap:24px 64px;padding:40px 0;border-bottom:1px solid #CDD2CE">
+<div style="flex:1 1 520px;position:relative;height:440px;min-width:0"><div class="viz" data-kind="collision" style="position:absolute;inset:0"></div></div>
+<div style="flex:1 1 400px;max-width:560px;align-self:center">
+<h2 style="margin:0 0 12px;font-size:32px;font-weight:400;line-height:1.2">Quantum devices and technology</h2>
+<p style="margin:0;font-size:19px;line-height:1.6">Every qubit, sensor and amplifier is an open quantum system. We build theory for devices that must live with noise and loss, and look for ways to turn dissipation into a resource for control, measurement and state preparation.</p>
+</div>
+</article>
+
+<article style="display:flex;flex-wrap:wrap;gap:24px 64px;padding:40px 0;">
+<div style="flex:1 1 520px;position:relative;height:440px;min-width:0"><div class="viz" data-kind="band" style="position:absolute;inset:0"></div></div>
+<div style="flex:1 1 400px;max-width:560px;align-self:center">
+<h2 style="margin:0 0 12px;font-size:32px;font-weight:400;line-height:1.2">Condensed matter physics</h2>
+<p style="margin:0;font-size:19px;line-height:1.6">The collective behaviour of electrons and spins in solids. Band structures, Fermi surfaces and interactions set the stage on which transport and dissipation play out, and connect our models to materials and experiments.</p>
+</div>
+</article>
+</section>
+
+<section aria-labelledby="proj-h" class="wrap" style="padding-top:72px">
+<h2 id="proj-h" style="margin:0 0 24px;font-size:36px;font-weight:400">Ongoing projects</h2>
+<ul style="list-style:none;margin:0;padding:0;border-bottom:1px solid #CDD2CE"><li style="display:flex;flex-wrap:wrap;gap:8px 48px;padding:24px 0;border-top:1px solid #CDD2CE"><h3 style="flex:0 0 300px;margin:0;font-size:22px;font-weight:400;line-height:1.3">Disorder-free Sinai dynamics</h3><div style="flex:1 1 360px"><p style="margin:0 0 6px;font-size:18px;line-height:1.55">A single qubit, colliding with a stream of Jaynes–Cummings ancillas, shows anomalously slow Sinai-type spreading with no disorder at all.</p><p style="margin:0;font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#545C69">[Team members]</p></div></li><li style="display:flex;flex-wrap:wrap;gap:8px 48px;padding:24px 0;border-top:1px solid #CDD2CE"><h3 style="flex:0 0 300px;margin:0;font-size:22px;font-weight:400;line-height:1.3">[Project title]</h3><div style="flex:1 1 360px"><p style="margin:0 0 6px;font-size:18px;line-height:1.55">[One sentence on the question the project asks and why it matters.]</p><p style="margin:0;font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#545C69">[Team members]</p></div></li><li style="display:flex;flex-wrap:wrap;gap:8px 48px;padding:24px 0;border-top:1px solid #CDD2CE"><h3 style="flex:0 0 300px;margin:0;font-size:22px;font-weight:400;line-height:1.3">[Project title]</h3><div style="flex:1 1 360px"><p style="margin:0 0 6px;font-size:18px;line-height:1.55">[One sentence on the question the project asks and why it matters.]</p><p style="margin:0;font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#545C69">[Team members]</p></div></li><li style="display:flex;flex-wrap:wrap;gap:8px 48px;padding:24px 0;border-top:1px solid #CDD2CE"><h3 style="flex:0 0 300px;margin:0;font-size:22px;font-weight:400;line-height:1.3">[Project title]</h3><div style="flex:1 1 360px"><p style="margin:0 0 6px;font-size:18px;line-height:1.55">[One sentence on the question the project asks and why it matters.]</p><p style="margin:0;font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#545C69">[Team members]</p></div></li></ul>
+</section>
+
+<section aria-labelledby="pubs-h" style="max-width:1280px;margin:0 auto;padding:72px 40px 24px;display:flex;flex-wrap:wrap;gap:24px 64px;border-top:1px solid #CDD2CE">
+<div style="flex:0 0 300px">
+<h2 id="pubs-h" style="margin:0 0 12px;font-size:36px;font-weight:400;line-height:1.15">Selected publications</h2>
+<p style="margin:0;font-family:'Hanken Grotesk',sans-serif;font-size:15px"><a href="https://scholar.google.com/citations?user=FSe_W_EAAAAJ&amp;hl=en" target="_blank" rel="noopener">Full list on Archak Purkayastha’s Google Scholar</a></p>
+</div>
+<ol style="flex:1 1 480px;max-width:760px;list-style:none;margin:0;padding:0;font-size:18px;line-height:1.5">
+<li style="padding:18px 0;border-top:1px solid #CDD2CE"><span style="display:block">[Title of paper]</span><span style="display:block;font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#545C69">[Authors], <i>[Journal]</i> [Volume], [Page] ([Year])</span></li>
+<li style="padding:18px 0;border-top:1px solid #CDD2CE"><span style="display:block">[Title of paper]</span><span style="display:block;font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#545C69">[Authors], <i>[Journal]</i> [Volume], [Page] ([Year])</span></li>
+<li style="padding:18px 0;border-top:1px solid #CDD2CE"><span style="display:block">[Title of paper]</span><span style="display:block;font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#545C69">[Authors], <i>[Journal]</i> [Volume], [Page] ([Year])</span></li>
+<li style="padding:18px 0;border-top:1px solid #CDD2CE;border-bottom:1px solid #CDD2CE"><span style="display:block">[Title of paper]</span><span style="display:block;font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#545C69">[Authors], <i>[Journal]</i> [Volume], [Page] ([Year])</span></li>
+</ol>
+</section>
+
+<section aria-labelledby="join-h" class="wrap split" style="padding-top:72px;padding-bottom:96px">
+<div style="flex:1 1 480px;max-width:640px;padding:36px 40px;background:#E2E6EE;border-radius:4px">
+<h2 id="join-h" style="margin:0 0 12px;font-size:30px;font-weight:400">Join the group</h2>
+<p style="margin:0 0 20px;font-size:18px;line-height:1.6">We take PhD students and postdocs who want to work on open quantum systems. Write to archak.p@phy.iith.ac.in with a CV and a few lines on what you would like to work on.</p>
+<a class="btn" href="mailto:archak.p@phy.iith.ac.in">Email Archak Purkayastha</a>
+</div>
+<div style="flex:1 1 300px;font-size:18px;line-height:1.6;display:flex;flex-direction:column;gap:24px">
+<h2 style="margin:0;font-size:22px;font-weight:400">Contact</h2>
+<div><p class="label">Email</p><a href="mailto:archak.p@phy.iith.ac.in">archak.p@phy.iith.ac.in</a></div>
+<div><p class="label">Address</p><p style="margin:0">PH-314, Physics Building<br>IIT Hyderabad</p></div>
+</div>
+</section>
+<footer class="site-footer"><div>D2Q, Driven Dissipative Quantum System group, Department of Physics, IIT Hyderabad</div></footer>
+</div>
+</body>
+</html>
